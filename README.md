@@ -22,9 +22,13 @@ HTML, CSS, JavaScript, Google Apps Script, Google Sheets and GitHub Pages
 
 | Member | Role |
 | Siddhesh Dhomane | Team Lead, backend, integration, deployment and some frontend |
+
 | Shubham Kurhade | Frontend development and basic layout planning |
+
 | Suraj Fulkar | Frontend development |
+
 | Shrikant Raundale | Content, Privacy Policy, Terms and Conditions, logo and images |
+
 | Swapnil Kakde | Testing and reporting layout issues |
 
 ## Credits
